@@ -1,6 +1,6 @@
 ---
 name: product-trio-session
-description: Simulate a Product Manager, Designer, and Engineer working a feature in real time, surfacing the disagreements and tradeoffs you'd discover in an actual trio call. Use before scheduling the real trio session, during early discovery, or when you want to stress-test a feature framing before committing team time. Triggers on phrases like "run a product trio", "simulate a trio session", "PM designer engineer discussion", "trio audit", "product trio on X", "продакт-триo на X", "разговор pm дизайнера и разработчика".
+description: Simulate a Product Manager, Designer, and Engineer working a feature in real time, surfacing the disagreements and tradeoffs you'd discover in an actual trio call. Output is a transcript with 3 forced rounds (reactions, disagreement, convergence) plus structured meeting notes (agreed direction, open questions, deliberate cuts, risks accepted). Use instead of generic PM brainstorming when you want a real transcript with forced disagreement, not a flat idea list. Triggers on phrases like "run a product trio", "simulate a trio session", "PM designer engineer discussion on X", "product trio on X", "rehearse trio call on X", "продакт-трио на X", "разговор PM, дизайнера и разработчика про X".
 ---
 
 # Product Trio Session

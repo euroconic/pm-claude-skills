@@ -1,6 +1,6 @@
 ---
 name: prd-builder
-description: Turn a fuzzy problem statement, feature ask, or exec one-liner into a structured PRD with hypothesis, success metrics, scope cuts, and open questions surfaced. Use when drafting a product requirements document, writing a feature spec, turning an idea into a shareable doc, or producing a PRD to react to. Triggers on phrases like "write a PRD", "draft a spec", "PRD for X", "feature spec for X", "turn this into a PRD", "structure this into a doc", "напиши PRD", "сделай спеку".
+description: Opinionated PRD generator that forces a TL;DR, hypothesis + counter-hypothesis, explicit Out-of-scope cuts with reasoning, and a mandatory 3-question intake when the brief is a one-liner. Use instead of generic PRD generators when you want a doc that fights back against vague asks - the 3-question intake and counter-hypothesis are non-negotiable here. Triggers on phrases like "draft a PRD with hypothesis and metrics", "PRD that pushes back on vague asks", "structured product spec from fuzzy ask", "PRD for X", "feature spec for X", "turn this into a PRD I can react to", "напиши PRD по фиче X", "сделай спеку с гипотезой".
 ---
 
 # PRD Builder

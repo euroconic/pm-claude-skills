@@ -1,6 +1,6 @@
 ---
 name: feedback-triage
-description: Take a raw pile of customer feedback (200+ items from Intercom, Zendesk, sales notes, support tickets, NPS comments) and turn it into ranked themes with JTBD clusters, sentiment, sample quotes, and priority scores. Use when running quarterly feedback review, processing a feature-request backlog, synthesizing customer-facing-team notes, or making sense of a feedback dump. Triggers on phrases like "triage this feedback", "cluster these requests", "themes in this feedback", "analyze customer requests", "feature request backlog", "разобрать обратную связь", "темы в фидбеке".
+description: Cluster + score a raw pile of customer feedback (200+ items from Intercom, Zendesk, sales notes, support tickets, NPS comments) into ranked themes with a composite Volume × Severity × Strategic Fit × Customer Weight priority score. Scoring sub-scores stay visible so reviewers can challenge specific dimensions, not just the final number. Use instead of basic feature-request analyzers when you have multi-source feedback and need composite priority scoring with visible sub-scores, not just frequency counts. Triggers on phrases like "triage this feedback", "cluster these requests", "themes in this feedback", "synthesize Intercom export", "make sense of NPS dump", "quarterly feedback review", "process sales-team feedback", "разобрать обратную связь", "темы в фидбеке".
 ---
 
 # Feedback Triage

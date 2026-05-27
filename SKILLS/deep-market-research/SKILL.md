@@ -1,6 +1,6 @@
 ---
 name: deep-market-research
-description: Run a deep, multi-phase market research scan with competitor mapping, customer evidence, segment sizing, and explicit gap analysis. Use when entering a new market, evaluating a category, sizing a strategic bet, or answering "where's the white space" for a product, ICP, or use case. Triggers on phrases like "market research on X", "scan the X market", "competitive landscape for X", "white space in X", "research the X category", "what's missing in X market", "deep dive on X market", "размотать рынок X".
+description: Map a market end-to-end and surface explicit white-space gaps plus strategic options with named tradeoffs. Goes beyond a competitor list to a decision-ready synthesis: TAM/SAM/SOM with assumptions, 10-15 competitors grouped by archetype, customer evidence, named gaps (who/what/why-not-solved/risk), 3 strategic options with cost and what-kills-each, and a Confidence section flagging weak claims. Use instead of basic competitor-analysis or market-scan when you need a decision-ready synthesis, not just a comparison. Triggers on phrases like "market research on X", "where's the white space in X", "decision-ready market analysis of X", "competitive landscape and gaps in X", "strategic options in X market", "размотать рынок X", "найти gap на рынке X".
 ---
 
 # Deep Market Research
@@ -104,4 +104,6 @@ The final "Confidence" section is mandatory. Flag everything that's an inference
 
 ## Tools strategy
 
-If web search is available, use it for Phase 2 and 3 (current competitor info, recent quotes). If not, lean on training data but flag the confidence level explicitly. Do not pretend to have current data you don't have.
+**When web search is available, you MUST use it for Phase 2 (competitor mapping) and Phase 3 (customer evidence).** Skipping web search when available is the most common failure mode of this skill and produces stale outputs that won't survive scrutiny at an offsite. The skill is fundamentally about current market state, not historical knowledge.
+
+If web search is genuinely unavailable, lean on training data but flag the confidence level explicitly. Do not pretend to have current data you don't have.
