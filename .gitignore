@@ -8,3 +8,8 @@ node_modules/
 __pycache__/
 *.pyc
 .claude/
+
+# Skill creator eval workspace (test outputs, not for public release)
+skill-creator-workspace/
+*.skill
+

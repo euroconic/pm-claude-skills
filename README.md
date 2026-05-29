@@ -30,7 +30,7 @@ The set is opinionated. It assumes you ship AI products, work in B2B, and care m
 ## Install
 
 ```bash
-git clone https://github.com/andrew-tomin/pm-claude-skills.git
+git clone https://github.com/euroconic/pm-claude-skills.git
 cp -r pm-claude-skills/SKILLS/* ~/.claude/skills/
 ```
 
