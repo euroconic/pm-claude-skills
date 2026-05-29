@@ -66,7 +66,7 @@ Found a sharp edge? Open an issue. Built your own skill in the same style? Open 
 
 Built by Andrew Tomin, Senior PM at EPAM, currently shipping AI-native PM tooling.
 
-- LinkedIn: [career_lead](https://www.linkedin.com/in/career_lead/)
+- LinkedIn: [Andrew Tomin](https://www.linkedin.com/in/andrew-tomin-senior-product-manager/)
 - Substack: [andrewtomin.substack.com](https://andrewtomin.substack.com/)
 - Telegram: [@AndrewTomin](https://t.me/AndrewTomin) (personal) and [@productiz](https://t.me/productiz) (product channel, Russian)
 - Notes on building this set: see commit history
