@@ -1,6 +1,6 @@
 # PM Claude Skills
 
-Seven Claude Skills for Product Managers who actually build, not just prompt.
+Eight Claude Skills for Product Managers who actually build, not just prompt.
 
 This is not a prompt library. These are **Claude Skills** - structured capabilities Claude auto-invokes when your request matches their trigger description. You install them once, then Claude knows to use the right one without you naming it.
 
@@ -9,6 +9,7 @@ This is not a prompt library. These are **Claude Skills** - structured capabilit
 | Skill | What it does | When you reach for it |
 |---|---|---|
 | [`deep-market-research`](SKILLS/deep-market-research/SKILL.md) | Multi-phase market scan with competitor mapping, segment sizing, and explicit gap analysis | New market, fuzzy strategic question, "what's the white space" |
+| [`social-signal-research`](SKILLS/social-signal-research/SKILL.md) | Turns public X conversation into PM evidence, themes, and launch or market implications | Launch pulse, category chatter, creator/customer complaints, social proof |
 | [`synthetic-user-interview`](SKILLS/synthetic-user-interview/SKILL.md) | Generates calibrated personas and runs simulated discovery interviews against your hypothesis | Pre-research warm-up, sanity-check before real interviews, low-volume segments |
 | [`prd-builder`](SKILLS/prd-builder/SKILL.md) | Problem to a structured PRD with hypothesis, success metrics, scope cuts, and open questions | Feature ask from leadership, fuzzy problem, "draft me something to react to" |
 | [`prd-critic`](SKILLS/prd-critic/SKILL.md) | Skeptic + tech lead + customer red-team your PRD before you share it | After you draft a PRD, before sending to eng or exec review |
@@ -16,13 +17,13 @@ This is not a prompt library. These are **Claude Skills** - structured capabilit
 | [`feedback-triage`](SKILLS/feedback-triage/SKILL.md) | 200+ raw customer requests in, themed clusters with JTBD + sentiment + priority out | Quarterly backlog review, Intercom export, sales-team feedback dump |
 | [`ai-eval-scorer`](SKILLS/ai-eval-scorer/SKILL.md) | Feature spec to test cases to LLM-judge rubric to scorecard for any AI feature | Before shipping an AI feature, when "it works on my examples" isn't good enough |
 
-## Why these seven
+## Why these eight
 
 PM tooling on AI gets two extremes: shallow prompt packs ("act as a PM") or end-to-end agents that do everything badly. These skills sit in the middle. Each one nails a specific step in the PM loop:
 
 - **Discovery**: deep-market-research, synthetic-user-interview
 - **Delivery**: prd-builder, prd-critic, product-trio-session
-- **Pulse**: feedback-triage
+- **Pulse**: feedback-triage, social-signal-research
 - **Quality**: ai-eval-scorer
 
 The set is opinionated. It assumes you ship AI products, work in B2B, and care more about decision quality than about generating impressive-looking artifacts.
@@ -39,7 +40,7 @@ Restart Claude Code. The skills are now auto-discovered. You don't invoke them b
 To check they loaded:
 
 ```bash
-ls ~/.claude/skills/ | grep -E 'deep-market|synthetic|prd-|feedback-triage|ai-eval'
+ls ~/.claude/skills/ | grep -E 'deep-market|social-signal|synthetic|prd-|product-trio|feedback-triage|ai-eval'
 ```
 
 ## Using a skill
